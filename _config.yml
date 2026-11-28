@@ -1,0 +1,19 @@
+title: Physics 21
+description: Physics 21 Course Materials
+
+url: "https://tramosaurus.github.io"
+baseurl: "/physcs-21"
+
+remote_theme: tramosaurus/teaching-theme
+
+repository: tramosaurus/physcs-21
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-relative-links
+
+relative_links:
+  enabled: true
+  collections: true
+
+textbook: "Young, H. D., Freedman, R. A., & Young, H. D. (2020). University physics with modern physics (15th edition). Pearson Higher Education."
